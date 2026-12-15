@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<title>December Holiday Lights Guide | Raising the Bar in Real Estate</title>
+<!--
+  SUBJECT LINE IDEAS:
+    A: Bay Area holiday lights—plus how to build your route
+    B: Aye Aye, *|FNAME|*: December lights across the Bay
+    C: Where to see holiday lights in SF, East Bay & Peninsula
+
+  FROM NAME: "Osazee Edebiri | Raising the Bar in Real Estate".
+  REPLY-TO: osazee@kw.com (monitored).
+-->
+<!--[if gte mso 9]><xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml><![endif]-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+body,table,td,a{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;}
+table,td{mso-table-lspace:0pt;mso-table-rspace:0pt;}
+img{-ms-interpolation-mode:bicubic;}
+a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important;}
+[hidden]{display:none!important;}
+
+:root{
+  --page:#EDEAE7;
+  --card:#FFFFFF;
+  --panel:#F8F4F1;
+  --line:#E6DDD6;
+  --rust:#AC3511;
+  --ink:#17110E;
+  --text:#1C1815;
+  --muted:#6B625C;
+  --display:'Bebas Neue', Impact, 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
+  --body:'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body{margin:0;padding:0;width:100%;background-color:var(--page);font-family:var(--body);color:var(--text);}
+.wrap{max-width:600px;margin:0 auto;padding:0 12px 28px;}
+.top-note{text-align:center;padding:14px 0;font-size:12px;line-height:1.4;color:var(--muted);}
+.top-note a{color:var(--rust);text-decoration:underline;}
+
+.card-shell{
+  background-color:var(--card);
+  border-radius:18px;
+  overflow:hidden;
+  border:1px solid var(--line);
+}
+
+/* HERO - matches November Newsletter */
+.hero{
+  text-align:center;
+  background-color:#5A1A08;
+  background-image:radial-gradient(ellipse at 50% 0%, rgba(236,120,64,0.55) 0%, rgba(236,120,64,0) 62%), linear-gradient(165deg,#C23C14 0%,#5A1A08 52%,#0C0807 100%);
+  padding:26px 28px 28px;
+}
+.tag{
+  font-family:var(--display);
+  font-size:19px;
+  line-height:1;
+  letter-spacing:3px;
+  color:#F8D9C8;
+}
+h1.h1{
+  margin:0;
+  padding-top:14px;
+  font-family:var(--display);
+  font-weight:400;
+  font-size:60px;
+  line-height:1;
+  letter-spacing:1.5px;
+  color:#FFFFFF;
+}
+.quote-tag{
+  font-family:var(--body);
+  font-size:15px;
+  line-height:1.4;
+  font-style:italic;
+  color:#FFFFFF;
+  padding-top:10px;
+}
+.socials{margin:14px auto 0;display:flex;justify-content:center;gap:18px;}
+.socials a{font-size:13px;font-weight:700;line-height:1;color:#FFFFFF;text-decoration:underline;}
+
+.px{padding-left:28px;padding-right:28px;}
+
+/* GREETING ROW */
+.greet{display:flex;align-items:center;gap:16px;padding:26px 28px 0;}
+.avatar{
+  width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none;
+  border:3px solid var(--rust);
+}
+.greet-title{
+  font-family:var(--display);
+  font-size:34px;line-height:1.05;letter-spacing:1px;color:var(--ink);
+}
+.greet-sub{font-size:15px;line-height:1.45;color:var(--text);padding-top:4px;}
+
+/* SECTION HEADERS */
+.sec-head{padding:36px 28px 0;}
+.bar{width:48px;height:4px;background-color:var(--rust);}
+h2.h2{
+  margin:0;
+  padding-top:12px;
+  font-family:var(--display);
+  font-weight:400;
+  font-size:42px;
+  line-height:1.05;
+  letter-spacing:1px;
+  color:var(--ink);
+}
+
+/* PANELS & TILES */
+.panel{
+  background-color:var(--panel);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:18px;
+}
+.tiles{display:flex;gap:8px;padding:20px 28px 0;}
+.tile{
+  flex:1;
+  background-color:var(--panel);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:14px 12px;
+}
+.tile-lbl{
+  font-family:var(--display);
+  font-size:17px;line-height:1;letter-spacing:1.5px;color:var(--muted);
+}
+.tile-num{
+  font-family:var(--display);
+  font-size:40px;line-height:1.05;color:var(--rust);padding-top:6px;
+}
+.tile-sub{font-size:13px;line-height:1.35;color:var(--text);padding-top:2px;}
+
+/* PILL BUTTONS */
+.btn-pill{
+  display:block;
+  width:100%;
+  text-align:center;
+  background-color:var(--rust);
+  border:2px solid var(--rust);
+  border-radius:99px;
+  padding:15px 24px;
+  font-family:var(--display);
+  font-size:23px;
+  line-height:1;
+  letter-spacing:1.5px;
+  color:#FFFFFF;
+  text-decoration:none;
+  cursor:pointer;
+}
+.btn-ghost{
+  display:inline-block;
+  text-align:center;
+  background-color:transparent;
+  border:2px solid var(--rust);
+  border-radius:99px;
+  padding:9px 16px;
+  font-family:var(--display);
+  font-size:18px;
+  line-height:1;
+  letter-spacing:1px;
+  color:var(--rust);
+  text-decoration:none;
+  cursor:pointer;
+}
+
+/* FILTER CHIPS & ROUTE BAR */
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:14px 28px 0;}
+.chip{
+  font-family:var(--display);
+  font-size:17px;
+  letter-spacing:1px;
+  padding:7px 14px;
+  border-radius:99px;
+  border:1px solid var(--rust);
+  background:#FFFFFF;
+  color:var(--rust);
+  cursor:pointer;
+}
+.chip[aria-pressed="true"]{background:var(--rust);color:#FFFFFF;}
+
+.route-bar{
+  display:flex;justify-content:space-between;align-items:center;gap:10px;
+  padding:16px 28px 0;font-size:14px;color:var(--muted);
+}
+.seg{display:inline-flex;border:1px solid var(--rust);border-radius:99px;overflow:hidden;background:#FFFFFF;}
+.seg button{
+  font-family:var(--display);font-size:16px;letter-spacing:1px;
+  padding:6px 14px;border:0;background:transparent;color:var(--rust);cursor:pointer;
+}
+.seg button[aria-pressed="true"]{background:var(--rust);color:#FFFFFF;}
+
+/* INTERACTIVE MAP */
+.map-wrap{padding:14px 28px 0;}
+#map{
+  height:320px;
+  width:100%;
+  border-radius:14px;
+  border:1px solid var(--line);
+  background:var(--panel);
+  z-index:1;
+}
+.pin{
+  background:var(--rust);
+  color:#FFFFFF;
+  border:2px solid #FFFFFF;
+  border-radius:50%;
+  width:28px;height:28px;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--body);font-size:12px;font-weight:700;
+  box-shadow:0 2px 6px rgba(23,17,14,0.35);
+}
+.pin.user-pin{background:#1F5C46;width:18px;height:18px;font-size:0;}
+
+.map-actions{display:flex;flex-wrap:wrap;gap:8px;padding:12px 28px 0;}
+.map-actions .btn-ghost{flex:1;min-width:140px;}
+
+/* STOP CARDS */
+.stops-wrap{padding:16px 28px 0;}
+.area-h{
+  margin:22px 0 10px;
+  font-family:var(--display);
+  font-size:28px;line-height:1.1;letter-spacing:1px;color:var(--rust);
+}
+.stop-card{
+  position:relative;
+  background-color:var(--panel);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:16px 18px;
+  margin-bottom:12px;
+}
+.stop-badge{
+  display:inline-block;
+  font-family:var(--display);
+  font-size:15px;letter-spacing:1px;
+  background:#FFFFFF;border:1px solid var(--line);
+  color:var(--rust);padding:3px 10px;border-radius:99px;
+}
+.heart-btn{
+  position:absolute;top:14px;right:14px;
+  width:38px;height:38px;border-radius:50%;
+  border:1px solid var(--rust);background:#FFFFFF;color:var(--rust);
+  font-size:18px;line-height:1;cursor:pointer;
+}
+.heart-btn[aria-pressed="true"]{background:var(--rust);color:#FFFFFF;}
+.stop-title{
+  margin:8px 44px 4px 0;
+  font-family:var(--display);
+  font-size:28px;line-height:1.1;letter-spacing:.5px;color:var(--ink);
+}
+.stop-where{margin:0;font-size:13px;font-weight:700;color:var(--muted);}
+.stop-desc{margin:8px 0 0;font-size:15px;line-height:1.55;color:var(--text);}
+.stop-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
+.stop-links a, .stop-links button{
+  font-family:var(--display);font-size:17px;letter-spacing:1px;
+  padding:8px 16px;border-radius:99px;text-decoration:none;cursor:pointer;
+}
+.stop-links .primary-link{background:var(--rust);border:2px solid var(--rust);color:#FFFFFF;}
+.stop-links .sec-link{background:#FFFFFF;border:2px solid var(--rust);color:var(--rust);}
+
+.route-tools{display:flex;flex-wrap:wrap;gap:8px;padding:14px 28px 0;align-items:center;}
+
+/* SIGN-OFF & FOOTER */
+.signoff{padding:28px 28px 24px;font-size:15px;line-height:1.75;color:var(--text);}
+.signoff a{color:var(--rust);text-decoration:none;}
+.foot{
+  background-color:var(--panel);
+  border-top:1px solid var(--line);
+  padding:28px 28px 34px;
+  text-align:center;
+  font-size:13px;line-height:1.7;color:var(--muted);
+}
+.foot-brand{
+  font-family:var(--display);
+  font-size:24px;letter-spacing:1.5px;color:var(--ink);
+}
+.foot-tag{font-style:italic;color:var(--rust);font-weight:700;margin-top:4px;}
+.foot a{color:var(--rust);text-decoration:underline;}
+
+@media only screen and (max-width:620px){
+  .px,.sec-head,.chips,.route-bar,.map-wrap,.map-actions,.stops-wrap,.route-tools,.signoff,.foot{
+    padding-left:18px!important;padding-right:18px!important;
+  }
+  .greet{padding-left:18px!important;padding-right:18px!important;}
+  .tiles{flex-direction:column;padding-left:18px!important;padding-right:18px!important;}
+  h1.h1{font-size:48px!important;}
+  h2.h2{font-size:36px!important;}
+}
+
+@media (prefers-color-scheme: dark){
+  body{background-color:#121212!important;color:#EDE8E4!important;}
+  .card-shell{background-color:#1B1B1B!important;border-color:#3A322E!important;}
+  .panel,.tile,.stop-card,.foot{background-color:#262220!important;border-color:#3A322E!important;}
+  .greet-title,h2.h2,.stop-title,.foot-brand{color:#FFFFFF!important;}
+  .tile-sub,.stop-desc,.signoff{color:#EDE8E4!important;}
+  .top-note,.route-bar,.stop-where,.foot{color:#B3A9A3!important;}
+  .chip,.seg,.heart-btn,.stop-links .sec-link,.btn-ghost{background-color:#1B1B1B!important;color:#F2A986!important;border-color:#D2531F!important;}
+  .chip[aria-pressed="true"],.seg button[aria-pressed="true"],.heart-btn[aria-pressed="true"],.stop-links .primary-link,.btn-pill{background-color:#D2531F!important;color:#FFFFFF!important;border-color:#D2531F!important;}
+  .bar{background-color:#D2531F!important;}
+  .tile-num,.area-h,.foot-tag,.signoff a,.foot a,.stop-badge{color:#F2A986!important;}
+}
+</style>
+</head>
+<body>
+<span style="display:none;font-size:0;line-height:0;max-height:0;max-width:0;opacity:0;overflow:hidden;visibility:hidden;">Bay Area holiday stops across SF, East Bay &amp; Peninsula—filter, save your route, and explore.&#847;&zwnj;&nbsp;</span>
+
+<div class="wrap">
+  <div class="top-note">December Holiday Guide &bull; <a href="*|ARCHIVE|*">View in browser</a></div>
+
+  <div class="card-shell">
+    <!-- HERO -->
+    <div class="hero">
+      <div class="tag">#RealEstateWithFitRealtorZee</div>
+      <h1 class="h1">December Holiday Lights</h1>
+      <div class="quote-tag">&ldquo;Raising the Bar in Real Estate&rdquo;</div>
+      <div class="socials">
+        <a href="https://www.instagram.com/FitRealtorZee" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/osazee.edebiri" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.linkedin.com/in/osazee" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <!-- GREETING -->
+    <div class="greet">
+      <img class="avatar" src="https://mcusercontent.com/20a9caa2b4ada5a83286dd54a/images/12ea5a5e-5adb-6340-0500-2b11b0783a20.jpg" alt="Osazee Edebiri, Realtor">
+      <div>
+        <div class="greet-title">Aye Aye, *|FNAME|*</div>
+        <div class="greet-sub">Your Bay Area holiday lights guide. Built to tour, save, and share.</div>
+      </div>
+    </div>
+
+    <!-- BAY AREA SNAPSHOT TILES -->
+    <div class="tiles">
+      <div class="tile">
+        <div class="tile-lbl">SF &amp; COAST</div>
+        <div class="tile-num">3 STOPS</div>
+        <div class="tile-sub">Union Sq, Nob Hill &amp; Castro</div>
+      </div>
+      <div class="tile">
+        <div class="tile-lbl">EAST BAY</div>
+        <div class="tile-num">2 STOPS</div>
+        <div class="tile-sub">Rockridge/Piedmont &amp; Lake Merritt</div>
+      </div>
+      <div class="tile">
+        <div class="tile-lbl">PENINSULA / SOUTH</div>
+        <div class="tile-num">4 STOPS</div>
+        <div class="tile-sub">Filoli, Burlingame, Vasona &amp; SJ</div>
+      </div>
+    </div>
+
+    <div class="px" style="padding-top:20px;">
+      <a class="btn-pill" href="https://go.oncehub.com/OsazeeEdebiri" target="_blank" rel="noopener">Schedule a Bay Area Chat</a>
+    </div>
+
+    <!-- INTRO / NOTE FROM OSAZEE -->
+    <div class="sec-head">
+      <div class="bar"></div>
+      <h2 class="h2">The Bay Area Lights Edit</h2>
+    </div>
+    <div class="px" style="padding-top:14px;">
+      <div class="panel">
+        <p style="margin:0 0 12px;font-size:15px;line-height:1.6;">Some of the best holiday memories happen after dark with coffee or cocoa in hand, good music playing, and someone pointing out a block that went all out.</p>
+        <p style="margin:0 0 12px;font-size:15px;line-height:1.6;">Pick your Bay Area stops on the map or list below, tap the heart to save your favorites, and build a custom evening drive for your family or clients.</p>
+        <p style="margin:0;font-size:15px;line-height:1.6;"><em>Happy Holidays from the Bay Area, Osazee</em></p>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE MAP & LIST -->
+    <div class="sec-head">
+      <div class="bar"></div>
+      <h2 class="h2">Interactive Map &amp; Stops</h2>
+    </div>
+
+    <div class="chips" id="filters">
+      <button class="chip" type="button" data-filter="All" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-filter="San Francisco" aria-pressed="false">San Francisco</button>
+      <button class="chip" type="button" data-filter="Oakland &amp; East Bay" aria-pressed="false">Oakland &amp; East Bay</button>
+      <button class="chip" type="button" data-filter="Peninsula &amp; South Bay" aria-pressed="false">Peninsula &amp; South Bay</button>
+      <button class="chip" type="button" data-filter="Public displays" aria-pressed="false">Public displays</button>
+      <button class="chip" type="button" data-filter="Radio tune-in" aria-pressed="false">Radio tune-in</button>
+      <button class="chip" type="button" data-filter="Ticketed" aria-pressed="false">Ticketed</button>
+    </div>
+
+    <div class="route-bar">
+      <span id="count"><strong>9 Bay Area stops</strong></span>
+      <div class="seg">
+        <button id="vAll" type="button" aria-pressed="true">All Stops</button>
+        <button id="vMine" type="button" aria-pressed="false">My Route <span id="n">(0)</span></button>
+      </div>
+    </div>
+
+    <div class="map-wrap">
+      <div id="map" role="region" aria-label="Interactive map of Bay Area holiday light displays"></div>
+    </div>
+
+    <div class="map-actions">
+      <button class="btn-ghost" id="meBtn" type="button">Show Where I Am</button>
+      <button class="btn-ghost" id="wholeBtn" type="button">See All Stops</button>
+    </div>
+
+    <div id="tools" class="route-tools" hidden>
+      <a class="btn-pill" id="route" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/" style="width:auto;flex:1;">Drive My Route</a>
+      <button class="btn-ghost" id="copy" type="button">Copy My List</button>
+      <span id="copyStatus" style="font-size:13px;color:var(--muted);" aria-live="polite"></span>
+    </div>
+
+    <div id="list" class="stops-wrap"></div>
+
+    <div class="px" style="padding-top:10px;">
+      <p style="margin:0;font-size:12px;line-height:1.55;color:var(--muted);">Hours, ticket availability, and street traffic can change. Please stay on sidewalks/streets, keep driveways clear, and be neighborly.</p>
+    </div>
+
+    <!-- SIGN-OFF -->
+    <div class="signoff">
+      <strong style="font-size:16px;color:var(--ink);">Osazee Edebiri</strong><br>
+      <a href="tel:4084718462">408-471-8462</a><br>
+      <a href="mailto:osazee@kw.com">osazee@kw.com</a><br>
+      <a href="https://www.liftedlivingwithOsazee.com" target="_blank" rel="noopener">www.liftedlivingwithOsazee.com</a><br>
+      <span style="color:var(--muted);">DRE #02145259 &bull; Keller Williams</span>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="foot">
+      <div class="foot-brand">Raising the Bar in Real Estate</div>
+      <div class="foot-tag">Osazee Edebiri &bull; Bay Area Real Estate</div>
+      <div style="padding-top:12px;">
+        <strong>Mailing Address:</strong><br>
+        191 Sand Creek Ste. 100<br>
+        Brentwood, CA 94513
+      </div>
+      <div style="padding-top:14px;">
+        Want to change how you receive these emails?<br>
+        <a href="*|UPDATE_PROFILE|*">Update preferences</a> or <a href="*|UNSUB|*">unsubscribe from this list</a>.
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+(function(){
+  const STOPS = [
+    {
+      num: 1,
+      area: "San Francisco",
+      tags: ["San Francisco", "Public displays"],
+      title: "Union Square Tree & Embarcadero Waterfront",
+      where: "333 Post St & The Embarcadero, San Francisco, CA",
+      addr: "Union Square, San Francisco, CA",
+      desc: "Classic city kickoff with the Union Square holiday tree and waterfront strolls along the Embarcadero. Bundle up with a warm drink.",
+      lat: 37.7879,
+      lng: -122.4074
+    },
+    {
+      num: 2,
+      area: "San Francisco",
+      tags: ["San Francisco", "Radio tune-in"],
+      title: "Nob Hill & Pacific Heights View Loop",
+      where: "California St & Pacific Ave, San Francisco, CA",
+      addr: "Nob Hill, San Francisco, CA",
+      desc: "Crisp hill views, decorated facades, and holiday playlists in the car with evening skyline views across the city.",
+      lat: 37.7929,
+      lng: -122.4161
+    },
+    {
+      num: 3,
+      area: "San Francisco",
+      tags: ["San Francisco"],
+      title: "The Castro \u201cTom & Jerry\u201d Tradition",
+      where: "21st St (between Sanchez & Noe), San Francisco, CA 94114",
+      addr: "21st St and Sanchez St, San Francisco, CA 94114",
+      desc: "One of San Francisco\u2019s best-known residential holiday traditions. Expect busy sidewalks—park a block or two away and walk in.",
+      lat: 37.7564,
+      lng: -122.4316
+    },
+    {
+      num: 4,
+      area: "Oakland & East Bay",
+      tags: ["Oakland & East Bay", "Public displays"],
+      title: "Rockridge & Piedmont Avenue Holiday Stroll",
+      where: "College Ave / Piedmont Ave, Oakland, CA",
+      addr: "Piedmont Ave, Oakland, CA",
+      desc: "Warm storefront lights, tree-lined streets, and easy spots to grab dinner or dessert around an East Bay holiday walk.",
+      lat: 37.8263,
+      lng: -122.2485
+    },
+    {
+      num: 5,
+      area: "Oakland & East Bay",
+      tags: ["Oakland & East Bay", "Public displays", "Radio tune-in"],
+      title: "Lake Merritt & Grand Lake Evening Loop",
+      where: "Lakeshore Ave & Grand Ave, Oakland, CA",
+      addr: "Grand Lake, Oakland, CA",
+      desc: "Waterfront reflections around the lake paired with nearby residential streets—great for exploring Oakland neighborhoods after dark.",
+      lat: 37.8087,
+      lng: -122.2477
+    },
+    {
+      num: 6,
+      area: "Peninsula & South Bay",
+      tags: ["Peninsula & South Bay", "Ticketed"],
+      title: "Filoli Historic House & Garden Holiday Lights",
+      where: "86 Canada Rd, Woodside, CA 94062",
+      addr: "86 Canada Rd, Woodside, CA 94062",
+      desc: "Illuminated garden paths and holiday estate grounds on the Peninsula. Reserve timed entry tickets in advance.",
+      lat: 37.4706,
+      lng: -122.3072
+    },
+    {
+      num: 7,
+      area: "Peninsula & South Bay",
+      tags: ["Peninsula & South Bay", "Public displays"],
+      title: "Burlingame Avenue Tree-Lit Promenade",
+      where: "Burlingame Ave, Burlingame, CA 94010",
+      addr: "Burlingame Ave, Burlingame, CA 94010",
+      desc: "Lit trees lining the avenue with easy dining and coffee stops between SFO, the coast, and the East Bay.",
+      lat: 37.5784,
+      lng: -122.3468
+    },
+    {
+      num: 8,
+      area: "Peninsula & South Bay",
+      tags: ["Peninsula & South Bay", "Ticketed", "Radio tune-in"],
+      title: "Fantasy of Lights at Vasona Lake County Park",
+      where: "333 Blossom Hill Rd, Los Gatos, CA 95032",
+      addr: "333 Blossom Hill Rd, Los Gatos, CA 95032",
+      desc: "South Bay drive-through light display with animated scenes and holiday radio tune-in. Check seasonal dates and passes ahead of time.",
+      lat: 37.2348,
+      lng: -121.9701
+    },
+    {
+      num: 9,
+      area: "Peninsula & South Bay",
+      tags: ["Peninsula & South Bay", "Public displays"],
+      title: "Christmas in the Park",
+      where: "Plaza de Cesar Chavez, San Jose, CA 95113",
+      addr: "Plaza de Cesar Chavez, San Jose, CA 95113",
+      desc: "Downtown San Jose holiday walk-through with decorated trees, displays, and festive evening energy.",
+      lat: 37.3333,
+      lng: -121.8897
+    }
+  ];
+
+  const listEl = document.getElementById("list");
+  const chips = Array.from(document.querySelectorAll("#filters .chip"));
+  const countEl = document.getElementById("count");
+  const vAll = document.getElementById("vAll");
+  const vMine = document.getElementById("vMine");
+  const nEl = document.getElementById("n");
+  const tools = document.getElementById("tools");
+  const routeLink = document.getElementById("route");
+  const copyBtn = document.getElementById("copy");
+  const copyStatus = document.getElementById("copyStatus");
+  const saved = new Set();
+  let activeFilter = "All";
+  let onlyMine = false;
+
+  const areas = ["San Francisco", "Oakland & East Bay", "Peninsula & South Bay"];
+  listEl.innerHTML = areas.map(area => {
+    const items = STOPS.filter(s => s.area === area).map(s => `
+      <article class="stop-card" data-num="${s.num}" data-area="${s.area}" data-tags="${s.tags.join(",")}" data-addr="${s.addr}">
+        <span class="stop-badge">Stop ${s.num} &bull; ${s.area}</span>
+        <button class="heart-btn" type="button" aria-label="Save Stop ${s.num} to my route" aria-pressed="false">&#9825;</button>
+        <h3 class="stop-title">${s.title}</h3>
+        <p class="stop-where">${s.where}</p>
+        <p class="stop-desc">${s.desc}</p>
+        <div class="stop-links">
+          <a class="primary-link" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(s.addr)}">Directions</a>
+          <button class="sec-link focus-pin" type="button" data-num="${s.num}">Show on Map</button>
+        </div>
+      </article>
+    `).join("");
+    return `<h3 class="area-h" data-area="${area}">${area}</h3>${items}`;
+  }).join("");
+
+  const map = L.map("map", { scrollWheelZoom: false }).setView([37.62, -122.25], 9);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 18,
+    attribution: "&copy; OpenStreetMap contributors"
+  }).addTo(map);
+
+  const markersByNum = {};
+  const allGroup = L.featureGroup();
+
+  STOPS.forEach(s => {
+    const icon = L.divIcon({
+      className: "",
+      html: `<div class="pin">${s.num}</div>`,
+      iconSize: [28, 28],
+      iconAnchor: [14, 14]
+    });
+    const marker = L.marker([s.lat, s.lng], { icon: icon, title: s.title });
+    marker.bindPopup(`<strong>Stop ${s.num}: ${s.title}</strong><br>${s.where}<br><small>${s.desc}</small>`);
+    marker.addTo(map);
+    marker.addTo(allGroup);
+    markersByNum[s.num] = marker;
+  });
+
+  if (STOPS.length) {
+    map.fitBounds(allGroup.getBounds().pad(0.15));
+  }
+
+  let userMarker = null;
+  document.getElementById("meBtn").addEventListener("click", () => {
+    if (!navigator.geolocation) {
+      copyStatus.textContent = "Location isn\u2019t supported on this browser.";
+      return;
+    }
+    navigator.geolocation.getCurrentPosition(pos => {
+      const ll = [pos.coords.latitude, pos.coords.longitude];
+      if (userMarker) map.removeLayer(userMarker);
+      userMarker = L.marker(ll, {
+        icon: L.divIcon({
+          className: "",
+          html: `<div class="pin user-pin"></div>`,
+          iconSize: [18, 18],
+          iconAnchor: [9, 9]
+        })
+      }).addTo(map).bindPopup("You are here").openPopup();
+      map.setView(ll, 11);
+    }, () => {
+      copyStatus.textContent = "Couldn\u2019t detect your location.";
+    });
+  });
+
+  document.getElementById("wholeBtn").addEventListener("click", () => {
+    map.fitBounds(allGroup.getBounds().pad(0.15));
+  });
+
+  document.querySelectorAll(".focus-pin").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const s = STOPS.find(item => item.num === Number(btn.dataset.num));
+      if (s && markersByNum[s.num]) {
+        map.setView([s.lat, s.lng], 13);
+        markersByNum[s.num].openPopup();
+        document.getElementById("map").scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    });
+  });
+
+  const cards = Array.from(document.querySelectorAll("#list .stop-card"));
+  const headings = Array.from(document.querySelectorAll("#list .area-h"));
+
+  function updateUI(){
+    nEl.textContent = "(" + saved.size + ")";
+    const savedStops = STOPS.filter(s => saved.has(s.num));
+    tools.hidden = savedStops.length === 0;
+    if (savedStops.length > 0){
+      const dest = encodeURIComponent(savedStops[savedStops.length - 1].addr);
+      const waypoints = savedStops.slice(0, -1).map(s => encodeURIComponent(s.addr)).join("|");
+      routeLink.href = "https://www.google.com/maps/dir/?api=1&destination=" + dest + (waypoints ? "&waypoints=" + waypoints : "");
+    }
+
+    let visibleCount = 0;
+    cards.forEach(card => {
+      const num = Number(card.dataset.num);
+      const tags = card.dataset.tags.split(",");
+      const matchesFilter = activeFilter === "All" || tags.includes(activeFilter);
+      const matchesMine = !onlyMine || saved.has(num);
+      const show = matchesFilter && matchesMine;
+      card.hidden = !show;
+      if (markersByNum[num]) {
+        if (show && !map.hasLayer(markersByNum[num])) markersByNum[num].addTo(map);
+        if (!show && map.hasLayer(markersByNum[num])) map.removeLayer(markersByNum[num]);
+      }
+      if (show) visibleCount++;
+    });
+
+    headings.forEach(h => {
+      const area = h.dataset.area;
+      const hasVisible = cards.some(c => !c.hidden && c.dataset.area === area);
+      h.hidden = !hasVisible;
+    });
+
+    countEl.innerHTML = "<strong>" + visibleCount + (visibleCount === 1 ? " Bay Area stop" : " Bay Area stops") + "</strong>";
+  }
+
+  chips.forEach(chip => {
+    chip.addEventListener("click", () => {
+      activeFilter = chip.dataset.filter;
+      chips.forEach(c => c.setAttribute("aria-pressed", c === chip ? "true" : "false"));
+      updateUI();
+    });
+  });
+
+  vAll.addEventListener("click", () => {
+    onlyMine = false;
+    vAll.setAttribute("aria-pressed", "true");
+    vMine.setAttribute("aria-pressed", "false");
+    updateUI();
+  });
+
+  vMine.addEventListener("click", () => {
+    onlyMine = true;
+    vMine.setAttribute("aria-pressed", "true");
+    vAll.setAttribute("aria-pressed", "false");
+    updateUI();
+  });
+
+  cards.forEach(card => {
+    const num = Number(card.dataset.num);
+    const btn = card.querySelector(".heart-btn");
+    btn.addEventListener("click", () => {
+      if (saved.has(num)){
+        saved.delete(num);
+        btn.setAttribute("aria-pressed", "false");
+        btn.innerHTML = "&#9825;";
+      } else {
+        saved.add(num);
+        btn.setAttribute("aria-pressed", "true");
+        btn.innerHTML = "&#9829;";
+      }
+      updateUI();
+    });
+  });
+
+  copyBtn.addEventListener("click", async () => {
+    const listText = STOPS.filter(s => saved.has(s.num))
+      .map((s, idx) => (idx + 1) + ". " + s.title + " \u2014 " + s.where)
+      .join("\n");
+    try {
+      await navigator.clipboard.writeText(listText);
+      copyStatus.textContent = "Copied route.";
+    } catch (e) {
+      copyStatus.textContent = "Use Drive My Route above.";
+    }
+  });
+
+  updateUI();
+})();
+</script>
+</body>
+</html>
